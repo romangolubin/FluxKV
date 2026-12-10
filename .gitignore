@@ -1,0 +1,16 @@
+/build/
+/cmake-build-*/
+/out/
+/Testing/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/CMakeUserPresets.json
+*.snapshot
+*.snapshot.*.tmp
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.exe
